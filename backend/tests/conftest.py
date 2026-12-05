@@ -5,7 +5,7 @@ import tempfile
 import pytest
 
 _tmp = tempfile.mkdtemp(prefix="cimaverso_test_")
-os.environ.setdefault("DATABASE_URL", "postgresql+psycopg://pguser@localhost:5433/cimaverso_test")
+os.environ.setdefault("DATABASE_URL", "postgresql+psycopg://cimaverso:cimaverso@localhost:5432/cimaverso_test")
 os.environ["STORAGE_DIR"] = _tmp
 os.environ["JWT_SECRET"] = "secreto-de-pruebas-con-longitud-suficiente-32b"
 
